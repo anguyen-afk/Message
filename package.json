@@ -1,0 +1,8 @@
+{
+  "name": "signal-room",
+  "version": "1.0.0",
+  "description": "A browser game of cipher messages from the stars, joined by QR code and room code.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
